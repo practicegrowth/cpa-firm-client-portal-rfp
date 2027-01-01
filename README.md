@@ -46,7 +46,7 @@ This RFP template is part of the PracticeGrowth open-resource ecosystem for CPA 
 - [**PracticeGrowth Tax Glossary**](https://github.com/practicegrowth/practicegrowth-tax-glossary) — 1,131+ tax terms from 18 authoritative sources, with comparison pages and structured data optimized for AI citation
 - [**Accounting Firm Website RFP Template**](https://github.com/practicegrowth/accounting-firm-website-rfp-template) — RFP template and evaluation scorecard for accounting firms selecting a website and AI development agency
 - [**CPA Firm AI & Automation RFP Template**](https://github.com/practicegrowth/cpa-firm-ai-automation-rfp) — RFP template for evaluating AI automation vendors (voice agents, chatbots, document processing, workflow automation)
-- [**CPA Firm SEO & Discoverability RFP Template**](https://github.com/practicegrowth/cpa-firm-seo-discoverability-rfp) — RFP template for evaluating SEO, AEO, and discoverability agencies
+- [**CPA Firm SEO & Discoverability RFP Template**](https://github.com/practicegrowth/cpa-firm-seo-aeo-discoverability-rfp) — RFP template for evaluating SEO, AEO, and discoverability agencies
 - [**Awesome Tax Firm Tech**](https://github.com/practicegrowth/awesome-tax-firm-tech) — Curated reference for technology used by modern tax and CPA firms
 
 ## License
